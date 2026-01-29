@@ -1,0 +1,43 @@
+
+.navbar.navbar-expand-lg {
+    background-color: #28A745;
+}
+
+.logo{
+    width: 150px;
+}
+.cama{
+    height: 200px;
+
+}
+.comida{
+    height: 200px;
+
+}
+.consultorio{
+    height: 200px;
+
+}
+.charquican{
+    height: 200px;
+
+}
+.feria{
+    height: 223px;
+
+}
+.ave{
+    height: 200px;
+
+}
+.formulario{
+   background-color: #28A745;
+}
+.footer{
+    justify-content: center;
+    text-align: center ;
+    margin: auto;
+    position: relative;
+
+    width: 30%;
+}
